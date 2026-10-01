@@ -263,7 +263,7 @@ from pathlib import Path
 # ============================================================
 # Configuration
 # ============================================================
-TRAINING_SCRIPT = "GNNNewPc.py"
+TRAINING_SCRIPT = "base.py"
 BASE_DIR = "Data/TwiBot-22"
 
 # Best known configuration

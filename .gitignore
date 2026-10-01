@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+Data/
+*.pyc
+*.npy
+*:Zone.Identifier
